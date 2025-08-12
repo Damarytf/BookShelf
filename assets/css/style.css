@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@500&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'inter', sans-serif;
+}
+
+input,
+button,
+select {
+    font-size: 16px;
+}
+
+.head_bar {
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgba(64, 64, 64, 0.8);
+    color: white;
+}
+
+main {
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+section {
+    width: 45vw;
+    border-radius: 20px;
+    background: linear-gradient(100deg, rgba(64, 64, 64, 0.8) -2.21%, rgba(64, 64, 64, 0.8) 104.82%);
+}
+
+.judul_kotak {
+    background-color: rgba(106, 0, 254, 0.8);
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.isi_kotak {
+    margin: 20px;
+}
+
+.input_section {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+}
+
+.judul_kotak h2 {
+    text-align: center;
+    color: white;
+}
+
+.input_section .isi_kotak form .input {
+    margin: 10px 0;
+}
+
+.input_section .isi_kotak form button {
+    background-color: #6a00ff;
+    color: white;
+    border: 0;
+    border-radius: 20px;
+    float: right;
+    display: block;
+    width: 30%;
+    padding: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.input_section .isi_kotak form .input input,
+.input_section .isi_kotak form .input select {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border-radius: 15px;
+    margin-top: 10px;
+    border: 1px solid #8848e0;
+    background-color: #E5CFF7;
+    color: #333;
+}
+
+.input_section .isi_kotak form .input select:focus {
+    outline: none;
+    border-color: #6a00ff;
+}
+
+.input_section .isi_kotak form .input label {
+    color: white;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input_section .isi_kotak form .input_inline {
+    margin: 12px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.input_section .isi_kotak form .input_inline label {
+    color: white;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: rgba(64, 64, 64, 0.8);
+    padding: 20px;
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+    .head_bar {
+        padding: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    section {
+        width: 90%;
+    }
+
+    .input_section .isi_kotak form button {
+        width: 50%;
+    }
+
+    .search_section form {
+        grid-template-columns: auto 1fr;
+    }
+
+    .search_section p {
+        margin-top: 20px;
+        margin-bottom: 8px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .head_bar {
+        padding: 25px;
+    }
+
+    main {
+        padding: 25px;
+    }
+
+    section {
+        width: 90%;
+    }
+
+    .search_section form input {
+        width: 100%;
+    }
+
+    .search_section form button {
+        width: 20vw;
+    }
+}

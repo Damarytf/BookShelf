@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf Website</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        body{
+            background: url('assets/img/perpustakaan.jpg')center/cover no-repeat;
+            margin: 0;
+            font-family: 'inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bacgorund-image">
+<header class="head_bar">
+<h1 class="head_bar__tittle">BokkShelf Website</h1>
+<p class="head_bar__desc">Bookshelf sederhana berbasis Website</p>
+</header>
+<main>
+    <section class="input_section">
+        <div class="judul_kotak">
+            <h2>Masukkan Buku Baru</h2>
+        </div>
+        <div class="isi_kotak">
+            <form id="inputBook">
+                <div class="input">
+                    <label for="inputBookTitle">Judul Buku</label>
+                    <input id="inputBookTitle" type="text" required>
+                </div>
+                <div class="input">
+                    <label for="inputBookAuthor"> Nama Penulis</label>
+                    <input id="inputBookAuthor" type="text" required>
+                </div>
+                <div class="input">
+                    <label for="inputBookYear">Tahun Terbit</label>
+                    <input id="inputBookYear" type="number" required>
+                </div>
+                <div class="input">
+                    <label for="inputBookCategory">Kategori Buku</label>
+                    <select id="inputBookCategory" required>
+                        <option value="Romance">Romance</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Horror">Horror</option>
+                        <option value="Mystery">Mystery</option>
+                        <option value="Thriller">Thriller</option>
+                        <option value="Comedy">Comedy</option>
+                        <option value="Inspirational">Inspirational</option>
+                        <option value="History">History</option>
+                        <option value="Psychology">Psychology</option>
+                        <option value="Family">Family</option>
+                        <option value="Adventure">Adventure</option>
+                    </select>
+                </div>
+                <div class="input_inline">
+                    <input id="inputBookIsComplete" type="checkbox">
+                    <label for="inputBookIsComplete">Selesai dibaca</label>
+                </div>
+                <button id="booksubmit" type="submit">Kirim</button>
+            </form>
+        </div>
+    </section>
+    
+    <section class="book_shelf">
+        <div class="judul_kotak">
+            <h2>Belum selesai dibaca</h2>
+        </div>
+        <div class="isi_kotak">
+            <div id="incompleteBookshelfList" class="book_list">
+            </div>
+        </div>
+    </section>
+    <section class="book_shelf">
+        <div class="judul_kotak">
+            <h2>Selesai dibaca</h2>
+        </div>
+        <div class="isi_kotak">
+            <div id="completeBookshelfList">
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>Follow me on:
+        <a href="https://www.instagram.com/damarytf_0/" target="_blank">
+            <img src="assets/img/Instagram.png" alt="Instagram" />
+        </a>
+        <a href="https://www.linkedin.com/in/damar-randu-yudhistira-trisna-fauzi-12441228b/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+            <img src="assets/img/Linkedln.png" alt="LinkedIn" />
+        </a>
+    </p>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
